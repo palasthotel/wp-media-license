@@ -27,5 +27,11 @@
     "@wordpress/element": "^10.0.0",
     "@wordpress/hooks": "^5.0.0",
     "@wordpress/scripts": "^37.2.0"
+  },
+  "overrides": {
+    "libxmljs2": {
+      "node-gyp": "^13.2.0"
+    },
+    "markdownlint-cli": "^0.50.1"
   }
 }
